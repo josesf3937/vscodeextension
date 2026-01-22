@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"my-mcp-server-ab0b7333": {
+			"url": "https://mcp.atlassian.com/v1/sse",
+			"type": "http"
+		},
+		"my-mcp-server-462a74c3": {
+			"url": "https://api.githubcopilot.com/mcp/",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
