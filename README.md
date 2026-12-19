@@ -1,4 +1,4 @@
-Hello from help
+Hello from the branch
 
 This is the README for your extension "vscodeextension". After writing up a brief description, we recommend including the following sections.
 
